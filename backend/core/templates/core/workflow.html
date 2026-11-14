@@ -1,0 +1,16 @@
+
+{% extends "core/base.html" %}
+
+{% block title %}Workflow | VUA ServiceDesk{% endblock %}
+
+{% block content %}
+<h1>Service Request Workflow</h1>
+
+<ol>
+    {% for stage in stages %}
+        <li>{{ stage }}</li>
+    {% empty %}
+        <li>No workflow stages available.</li>
+    {% endfor %}
+</ol>
+{% endblock %}
